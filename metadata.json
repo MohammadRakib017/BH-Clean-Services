@@ -1,0 +1,6 @@
+{
+  "name": "BH Clean Services",
+  "description": "Premium bilingual (EN/FR) cleaning company website for BH Clean Services in Luxembourg, featuring quote generator, service catalog, and lead conversion tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
